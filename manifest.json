@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "OVERLOAD V4",
+  "short_name": "OVERLOAD",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101419",
+  "theme_color": "#161b20",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
